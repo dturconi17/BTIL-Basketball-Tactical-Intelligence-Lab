@@ -1,0 +1,47 @@
+# Python and local environments
+.venv/
+.venv-btil-check/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+
+# Jupyter and editor state
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# SkillCorner data and locally generated reports: do not publish
+data/
+matches/
+opendata-basketball/
+reports/
+outputs/
+*.jsonl
+*.jsonl.gz
+*_game_data.json
+*_dynamic_events.json
+*.csv
+*.parquet
+*.pkl
+*.mp4
+*.webm
+
+# The only notebook intended for the public submission
+*.ipynb
+!/notebooks/BTIL_Production.ipynb
+
+# Presentation and Office temporary files
+*.pptx
+~$*
